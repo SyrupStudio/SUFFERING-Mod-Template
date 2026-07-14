@@ -4,6 +4,8 @@ version: "1.0.0"
 game_version: "1.0.0"
 author: "ModderJoe"
 description: "Prints hello, world!."
+environment: "both" # there can be server, client or both
 
 # The entry point script
-entry_point: "main.luau"
+server_entry_point: "main.luau"
+client_entry_point: "main.luau"
