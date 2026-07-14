@@ -1,0 +1,9 @@
+id: "example"
+name: "Example"
+version: "1.0.0"
+game_version: "1.0.0"
+author: "ModderJoe"
+description: "Prints hello, world!."
+
+# The entry point script
+entry_point: "main.luau"
